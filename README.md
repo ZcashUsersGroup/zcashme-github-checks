@@ -6,7 +6,7 @@ Verify that you control both your Zcash shielded address and this GitHub account
 
 2. Request the challenge from [Zcash.me](https://zcash.me/) (you will receive an emoji-code via shielded memo to your u‑address).​
 
-3. Follow the instruction in the shielded transaction memo field [Zcash.me](https://zcash.me/) will send you
+3. Follow the instructions in the shielded transaction memo field [Zcash.me](https://zcash.me/) will send you
 
 4. [Zcash.me](https://zcash.me/) verifies that:
 
